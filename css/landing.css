@@ -188,6 +188,9 @@ body.landing .footer-contact:focus-visible {
   text-underline-offset: 3px;
 }
 
+/* A legal link has to be easy to see: full crystal blue (6:1 on white). */
+body.landing .footer-legal { color: var(--crystal); }
+
 /* ── Spinning icons (built by js/landing.js) ───────────── */
 
 body.landing .app-card-icon.is-spinnable {
